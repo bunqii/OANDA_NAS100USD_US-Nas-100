@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_NAS100USD_US-Nas-100_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_NAS100USD_US-Nas-100_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 11921,
+  "row_count": 12360,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 1452
   },
   "last_candle": {
-    "time": 1797000000,
-    "Time": "2026-12-11T14:40:00.000000000Z",
-    "open": 26007.4,
-    "high": 26025.0,
-    "low": 25978.2,
-    "close": 25987.2,
-    "volume": 3656
+    "time": 1797026340,
+    "Time": "2026-12-11T21:59:00.000000000Z",
+    "open": 26332.8,
+    "high": 26332.8,
+    "low": 26331.8,
+    "close": 26332.8,
+    "volume": 8
   },
   "csv_file": "OANDA_NAS100USD_US-Nas-100_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 11921,
+  "csv_row_count": 12360,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 1452
   },
   "csv_last_candle": {
-    "time": 1797000000,
-    "Time": "2026-12-11T14:40:00.000000000Z",
-    "open": 26007.4,
-    "high": 26025.0,
-    "low": 25978.2,
-    "close": 25987.2,
-    "volume": 3656
+    "time": 1797026340,
+    "Time": "2026-12-11T21:59:00.000000000Z",
+    "open": 26332.8,
+    "high": 26332.8,
+    "low": 26331.8,
+    "close": 26332.8,
+    "volume": 8
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-11T14:41:22.000000000Z",
-  "generated_at": "2026-12-11T14:41:22.000000000Z",
+  "verified_at": "2026-12-12T15:21:00.000000000Z",
+  "generated_at": "2026-12-12T15:21:00.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-10T13:58:00Z",
-        "to": "2026-12-11T14:41:00Z",
+        "from": "2026-12-11T14:35:00Z",
+        "to": "2026-12-11T22:00:00Z",
         "code": 200,
         "msg": "OK"
       }
